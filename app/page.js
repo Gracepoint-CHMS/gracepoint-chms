@@ -3574,12 +3574,12 @@ function shrinkImageDataUrl(src, maxSide = 480, quality = 0.75) {
 }
 
 // Special giving types (used for non-church members, and also available for members)
-const NM_TYPES = ['Seed', 'Special Offering', 'Sacrifice', 'Purposive Giving'];
+const NM_TYPES = ['Harvest', 'Seed', 'Special Offering', 'Sacrifice', 'Purposive Giving'];
 
 
 // ---- Online giving with Paystack (visitors and members) ----
-const GIVE_CATS_VISITOR = ['Offering', 'Seed', 'Special Offering', 'Sacrifice', 'Purposive Giving', 'Welfare', 'Building Project', 'Other'];
-const GIVE_CATS_MEMBER = ['Tithe', 'Offering', 'Seed', 'Special Offering', 'Sacrifice', 'Purposive Giving', 'Welfare', 'Building Project', 'Thanksgiving', 'Missions', 'Pledge', 'Other'];
+const GIVE_CATS_VISITOR = ['Harvest', 'Offering', 'Seed', 'Special Offering', 'Sacrifice', 'Purposive Giving', 'Welfare', 'Building Project', 'Other'];
+const GIVE_CATS_MEMBER = ['Tithe', 'Offering', 'Harvest', 'Seed', 'Special Offering', 'Sacrifice', 'Purposive Giving', 'Welfare', 'Building Project', 'Thanksgiving', 'Missions', 'Pledge', 'Other'];
 
 async function startPaystackGift({ name, email, phone, category, purpose, amount, token }) {
   const headers = { 'Content-Type': 'application/json' };
