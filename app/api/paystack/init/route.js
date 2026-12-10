@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server';
 import { adminDb, paystack } from '../_lib';
 
-const CATS = ['Tithe', 'Offering', 'Seed', 'Special Offering', 'Sacrifice', 'Purposive Giving', 'Welfare', 'Building Project', 'Thanksgiving', 'Missions', 'Pledge', 'Other'];
+const CATS = ['Tithe', 'Offering', 'Harvest', 'Seed', 'Special Offering', 'Sacrifice', 'Purposive Giving', 'Welfare', 'Building Project', 'Thanksgiving', 'Missions', 'Pledge', 'Other'];
 
 export async function POST(req) {
   try {
